@@ -1,0 +1,199 @@
+{
+  "friends": [
+    {
+      "id": 1,
+      "name": "David Kim",
+      "picture": "https://randomuser.me/api/portraits/men/7.jpg",
+      "email": "david.kim@example.com",
+      "phone": "+1-555-1037",
+      "tags": [
+        "Family",
+        "Hobby"
+      ],
+      "bio": "College roommate, always up for a chat",
+      "preferred_contact": "call",
+      "goal_days": 21,
+      "days_since_contact": 10,
+      "last_contact_date": "2026-11-27",
+      "next_due_date": "2026-12-18",
+      "status": "On-Track",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 2,
+      "name": "Emma Wilson",
+      "picture": "https://randomuser.me/api/portraits/women/14.jpg",
+      "email": "emma.wilson@example.com",
+      "phone": "+1-555-1074",
+      "tags": [
+        "Sports"
+      ],
+      "bio": "Former colleague, great mentor",
+      "preferred_contact": "video",
+      "goal_days": 30,
+      "days_since_contact": 62,
+      "last_contact_date": "2026-10-06",
+      "next_due_date": "2026-11-05",
+      "status": "Overdue",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 3,
+      "name": "Lisa Nakamura",
+      "picture": "https://randomuser.me/api/portraits/women/21.jpg",
+      "email": "lisa.nakamura@example.com",
+      "phone": "+1-555-1111",
+      "tags": [
+        "Travel",
+        "Hobby"
+      ],
+      "bio": "Met at a travel meetup, loves hiking",
+      "preferred_contact": "call",
+      "goal_days": 30,
+      "days_since_contact": 74,
+      "last_contact_date": "2026-09-24",
+      "next_due_date": "2026-10-24",
+      "status": "Almost Due",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 4,
+      "name": "James Wright",
+      "picture": "https://randomuser.me/api/portraits/men/28.jpg",
+      "email": "james.wright@example.com",
+      "phone": "+1-555-1148",
+      "tags": [
+        "Work"
+      ],
+      "bio": "Neighbor turned close friend",
+      "preferred_contact": "call",
+      "goal_days": 30,
+      "days_since_contact": 16,
+      "last_contact_date": "2026-11-21",
+      "next_due_date": "2026-12-21",
+      "status": "On-Track",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 5,
+      "name": "Ryan Patel",
+      "picture": "https://randomuser.me/api/portraits/men/35.jpg",
+      "email": "ryan.patel@example.com",
+      "phone": "+1-555-1185",
+      "tags": [
+        "Neighbor",
+        "Work"
+      ],
+      "bio": "Former teammate from the football club",
+      "preferred_contact": "call",
+      "goal_days": 14,
+      "days_since_contact": 75,
+      "last_contact_date": "2026-09-23",
+      "next_due_date": "2026-10-07",
+      "status": "Almost Due",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 6,
+      "name": "Fatima Noor",
+      "picture": "https://randomuser.me/api/portraits/women/42.jpg",
+      "email": "fatima.noor@example.com",
+      "phone": "+1-555-1222",
+      "tags": [
+        "School"
+      ],
+      "bio": "Cousin who lives abroad",
+      "preferred_contact": "call",
+      "goal_days": 7,
+      "days_since_contact": 53,
+      "last_contact_date": "2026-10-15",
+      "next_due_date": "2026-10-22",
+      "status": "Overdue",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 7,
+      "name": "Carlos Mendes",
+      "picture": "https://randomuser.me/api/portraits/men/49.jpg",
+      "email": "carlos.mendes@example.com",
+      "phone": "+1-555-1259",
+      "tags": [
+        "Sports"
+      ],
+      "bio": "Business partner on side projects",
+      "preferred_contact": "email",
+      "goal_days": 60,
+      "days_since_contact": 51,
+      "last_contact_date": "2026-10-17",
+      "next_due_date": "2026-12-16",
+      "status": "Almost Due",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 8,
+      "name": "Victor Silva",
+      "picture": "https://randomuser.me/api/portraits/men/56.jpg",
+      "email": "victor.silva@example.com",
+      "phone": "+1-555-1296",
+      "tags": [
+        "Work"
+      ],
+      "bio": "Gym buddy, keeps me motivated",
+      "preferred_contact": "email",
+      "goal_days": 21,
+      "days_since_contact": 11,
+      "last_contact_date": "2026-11-26",
+      "next_due_date": "2026-12-17",
+      "status": "On-Track",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 9,
+      "name": "Adam Rahman",
+      "picture": "https://randomuser.me/api/portraits/men/63.jpg",
+      "email": "adam.rahman@example.com",
+      "phone": "+1-555-1333",
+      "tags": [
+        "Neighbor"
+      ],
+      "bio": "Book club friend, great recommendations",
+      "preferred_contact": "call",
+      "goal_days": 30,
+      "days_since_contact": 71,
+      "last_contact_date": "2026-09-27",
+      "next_due_date": "2026-10-27",
+      "status": "Overdue",
+      "is_archived": false,
+      "snoozed_until": null
+    },
+    {
+      "id": 10,
+      "name": "Samuel Okafor",
+      "picture": "https://randomuser.me/api/portraits/men/70.jpg",
+      "email": "samuel.okafor@example.com",
+      "phone": "+1-555-1370",
+      "tags": [
+        "Work"
+      ],
+      "bio": "Fellow photographer, shares travel tips",
+      "preferred_contact": "video",
+      "goal_days": 14,
+      "days_since_contact": 71,
+      "last_contact_date": "2026-09-27",
+      "next_due_date": "2026-10-11",
+      "status": "Overdue",
+      "is_archived": false,
+      "snoozed_until": null
+    }
+
+  ]
+
+}
